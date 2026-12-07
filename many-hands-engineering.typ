@@ -167,21 +167,19 @@
 
 = About the author
 
-I am a senior software engineer with twelve years of experience in building platforms. I was a founding engineer on the enterprise platform for generative AI at a Fortune 50 retailer. My work there centered on agent orchestration and multi-agent systems. Before that, I worked on network automation, research and development for distributed systems, large-scale observability infrastructure, and developer-platform engineering at startups and agencies. The research and development included a multi-backend distributed database with a custom protocol for cluster state.
+I'm a senior software engineer with twelve years of experience in building platforms. I was a founding engineer on the enterprise platform for generative AI at a Fortune 50 retailer. My work there centered on agent orchestration and multi-agent systems. Before that, I worked on network automation, research and development for distributed systems, large-scale observability infrastructure, and developer-platform engineering at startups and agencies.
 
 This handbook is the result of my work to understand what changes when most of the code is no longer typed by hand.
 
 = A note on AI assistance
 
-The ideas and the framework are mine. I used AI to help me record them in writing, to find prior work that supports and challenges them, and to review the draft.
-
-Many hands did the work. The judgment stayed mine. The handbook is about that division, so I state it openly here too.
+The ideas and the framework are mine. I used AI to help me record them in writing, to find prior work that supports and challenges them, and to review the draft. Many hands did the work.
 
 = A note on the name and the claim
 
-This handbook describes a framework that I call *Many Hands Engineering*. The name is mine, but the ideas are not. They come from distributed systems, complex adaptive systems, commons governance, swarm intelligence, cybernetics, and military command doctrine, among others. Where I coined a term or renamed an existing term, I say so and name the lineage. The goal is a shared language that teams can use in practice, not a claim of novelty. Part IV tracks the provenance openly.
+This handbook describes a framework that I call *Many Hands Engineering*. The name is mine, but the ideas are not. They come from distributed systems, complex adaptive systems, commons governance, swarm intelligence, cybernetics, and military command doctrine, among others. Where I coined a term or renamed an existing term, I say so and name the lineage. The goal is a shared language that teams can use in practice. Part IV tracks the provenance openly.
 
-This handbook is also not a definitive guide. It is *my view of the direction in which software engineering now moves*. It is also the framework that I find most useful for work in that direction.
+This handbook is also not a definitive guide. It is *my view of where software engineering is going*. It is also the framework that I find most useful for work in that direction.
 
 Some of what follows has strong evidence. Some is a working hypothesis, and current practice informs it. Some is an organizing metaphor that helps me think. I try to flag the difference where it matters. (See _What kind of claim is this?_ at the end of Part I.)
 
@@ -203,7 +201,7 @@ The handbook has four parts. Each part is useful on its own.
 
 #block(inset: (left: 4pt))[
   *Part I — The argument.* \
-  This part explains what changes, why the old questions are no longer enough, and the new question that is enough.
+  This part explains what changes, why the old questions are no longer enough, and the new question.
 
   #v(0.5em)
 
@@ -260,15 +258,15 @@ The unit of work has shifted before:
 
 The steward tends the *terrain*: the substrate, signals, boundaries, and conditions under which autonomous work succeeds or fails. Good terrain compounds. Each piece of work runs more cleanly, more safely, and faster than the last. The team's attention is freed for the decisions that most need it. Bad terrain collapses. Many hands work furiously and produce nothing that lasts.
 
-The ideas under the framework are older than the technology that makes them urgent. Termites build without blueprints. Common-pool resources are governed without tyranny. Armies delegate under uncertainty. Buildings learn, and cities zone. Distributed systems prove theorems about what they can and cannot promise.
+The ideas under the framework are older than the technology that makes them urgent. Termites build without blueprints. Armies delegate under uncertainty. Distributed systems prove theorems about what they can and cannot promise.
 
-None of this is decoration. These are the substrates on which the framework rests. The problems are not new. Only the speed and the scale at which we now face them are new.
+None of this is decoration. These are the substrates on which the framework rests. The problems are not new. Only the speed and the scale at which we now face them.
 
 = Why "Many Hands"
 
 #thesis[Many hands can build a lot. They can also make a mess. The difference is the system around them.]
 
-That is the whole picture. A shop with many skilled hands and no system produces noise. A shop with one skilled hand and a rigid system produces only what that hand can imagine. The craft is in the system. The system is the set of conditions that let many hands work in parallel without collisions and without loss of coherence. Those conditions also preserve the judgment that keeps the work honest.
+That is the whole picture. A shop with many skilled hands and no system produces noise. A shop with one skilled hand and a rigid system produces only what that hand can make. The craft is in the system. The system is the set of conditions that let many hands work in parallel without collisions and without loss of coherence.
 
 "Many hands" includes human engineers, AI agents, review systems, automated tests, linters, deployment pipelines, and on-call rotations. It also includes every other source of action in a modern codebase. Software has always had many hands. The difference now is that some of those hands can make real decisions on their own. That changes what the system around them must do.
 
@@ -284,20 +282,13 @@ A framework is worth its cost only if it is honest about what it knows. This doc
 
 - *Evidence-backed observations.* These are things that empirical research established or that the industry learned at high cost. They include Conway's Law, the impossibility theorems of distributed systems, and Ostrom's design principles for commons. They also include the human-factors literature on automation and the convergent failure patterns that major postmortems describe. The framework depends on these observations.
 - *Working design principles.* These are patterns that follow from the observations and seem to hold in the cases that I have studied or worked on. But they have not yet been verified at industry scale for the specific shape of agent-heavy engineering. These principles are placement, the staged transition, the economics of approval, and the five properties of trust. I commit to these principles because they are the best framing that I have found, not because the science is settled.
-- *Organizing metaphors.* This is language that helps us think clearly but does not claim to be literally true. The metaphors are terrain, the colony's immune system, and the four forces. These metaphors have a place here because they clarify. They are not theorems.
+- *Organizing metaphors.* Terrain, the colony's immune system, and the four forces are metaphors. They have a place here because they clarify. They are not theorems.
 
-Where it matters, I flag the layer of a claim. Where I do not flag, I am usually in the second layer. There, I describe what I think is the right move, based on what we know now. The reader who treats every line of this document as settled truth misses the point. The reader who treats every line as opinion also misses the point. The interesting work is to know which is which.
+Where it matters, I flag the layer of a claim. Where I do not flag, I am usually in the second layer. There, I describe what I think is the right move, based on what we know now.
 
-This handbook will be wrong in specific ways. It should be revised when the evidence demands it. These structural claims have strong support:
+This handbook will be wrong in specific ways. It should be revised when the evidence demands it.
 
-- The spectrum is real.
-- Positive feedback is dangerous.
-- Commons need governance.
-- Variety must match variety.
-- Humans move to roles with lower frequency and higher authority.
-- Trust must be earned, narrow, conditional, revocable, and expiring.
-
-The specific operational recommendations are bets. Theory and early practice inform them. *The framework is a principled hypothesis, not a proven methodology.* Use it accordingly.
+The structural claims have strong support. The specific operational recommendations are bets. Theory and early practice inform them. *The framework is a principled hypothesis, not a proven methodology.* Use it accordingly.
 
 // ─────────────────────────────────────────────────────────
 // PART II
@@ -317,8 +308,8 @@ The framework uses a small vocabulary, and it uses that vocabulary consistently.
 
 *The two modes* form the spectrum of how work is coordinated.
 
-- *Planned work.* Planned work is specified in advance, decomposed into bounded tasks, executed against the specification, and verified at scheduled checkpoints. Industry analogs are design-by-contract, formal methods, waterfall, and milestone-driven delivery. The lineage is Raymond's _cathedral_ (1997).
-- *Emergent work.* Emergent work is expressed as constraints and goals, coordinated through signals in a shared environment, integrated continuously, and verified through convergence. Industry analogs are trunk-based development, reconciliation loops, and bazaar-style open source. The lineage is Raymond's _bazaar_ (1997) and stigmergy (Grassé, 1959).
+- *Planned work* is specified in advance, decomposed into bounded tasks, executed against the specification, and verified at scheduled checkpoints. Industry analogs are design-by-contract, formal methods, waterfall, and milestone-driven delivery. The lineage is Raymond's _cathedral_ (1997).
+- *Emergent work* is expressed as constraints and goals, coordinated through signals in a shared environment, integrated continuously, and verified through convergence. Industry analogs are trunk-based development, reconciliation loops, and bazaar-style open source. The lineage is Raymond's _bazaar_ (1997) and stigmergy (Grassé, 1959).
 
 Most real systems are mixes of the two modes. The design work is to decide which mode belongs where.
 
