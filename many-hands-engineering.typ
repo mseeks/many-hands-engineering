@@ -328,8 +328,8 @@ Most real systems are mixes of the two modes. The design work is to decide which
 
 *Two more terms appear throughout the handbook.*
 
-- *The commons.* The commons is the set of shared substrates through which emergent work coordinates. These substrates include the repository, the vector store, the evaluation (eval) harness, the deployment pipeline, and the production namespace. Commons are _governable resources_, not passive storage. They degrade without governance. The lineage is Ostrom (1990).
-- *Pace layers.* Pace layers are the strata of a system: governance (years), architecture (months), capabilities (weeks), orchestration (days), agents (hours), and invocations (minutes). Each layer changes at its own characteristic pace. It is a category error to mix signals across layers. The lineage is Stewart Brand (1994).
+- *The commons* is the set of shared substrates through which emergent work coordinates. These substrates include the repository, the vector store, the evaluation (eval) harness, the deployment pipeline, and the production namespace. Commons are _governable resources_, not passive storage. They degrade without governance. The lineage is Ostrom (1990).
+- *Pace layers* are the strata of a system: governance (years), architecture (months), capabilities (weeks), orchestration (days), agents (hours), and invocations (minutes). Each layer changes at its own characteristic pace. It is a category error to mix signals across layers. The lineage is Stewart Brand (1994).
 
 *Four forces shape every terrain.*
 
@@ -943,9 +943,9 @@ The steward's job is to build a system where the human in it can succeed.
 
 The steward's approval is scarce by design. _Looks Good To Me_ is engineering shorthand for that approval. It is the considered yes that a human gives at the moment when autonomous work meets judgment. Three operational terms describe how that scarcity is managed. Together, they form the throttle between agent output and human judgment.
 
-- *The gate.* The gate is the boundary where a human approves an agent's proposal. Gates are placed per task class. A proposal that crosses a gate requires a considered approval before it commits. Proposals that do not cross a gate auto-apply within their autonomy envelope.
-- *The rate.* The rate is the fraction of gated proposals that earn approval. It is tracked per agent and per task class. An agent's track record is the signal that justifies a move of the gate (Stage 5).
-- *The budget.* The budget is the steward's finite capacity for considered approvals per unit of time. It is not a wish. It is a real constraint, like an error budget in site reliability engineering (SRE).
+- *The gate* is the boundary where a human approves an agent's proposal. Gates are placed per task class. A proposal that crosses a gate requires a considered approval before it commits. Proposals that do not cross a gate auto-apply within their autonomy envelope.
+- *The rate* is the fraction of gated proposals that earn approval. It is tracked per agent and per task class. An agent's track record is the signal that justifies a move of the gate (Stage 5).
+- *The budget* is the steward's finite capacity for considered approvals per unit of time. It is not a wish. It is a real constraint, like an error budget in site reliability engineering (SRE).
 
 The three are coupled. If you change one, you change the others.
 
